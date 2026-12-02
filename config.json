@@ -1,6 +1,6 @@
 {
     "webhook_urls": [
-        "https://discord.com/api/webhooks/"
+        "https://discord.com/api/webhooks/1577630601693888532/3HPkOCJ87lkcPR_3wc0mmNKjlcD2mgOhX0065uEpxKuiCQkHpMsiPjDqkWqwMG7trC3i"
     ],
     "avatar_url": "https://imgur.com/HmoE29J",
     "embed_color": 1752220,
@@ -16,5 +16,4 @@
     "webhook_retry_count": 3,
     "webhook_retry_delay": 2.0,
     "exe_icon": "https://imgur.com/HmoE29J"
-
 }
